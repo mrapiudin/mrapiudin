@@ -2,10 +2,6 @@
 
 Growing with code, learning, and building amazing projects.
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mrapiudin&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117" alt="Muhammad Rapiudin's GitHub Stats" />
-</div>
-
 ## 🚀 About Me
 
 - 🎓 Student at SMK WIKRAMA BOGOR
@@ -39,27 +35,10 @@ Growing with code, learning, and building amazing projects.
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mrapiudin&theme=tokyonight" alt="GitHub Streak" />
 </div>
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mrapiudin&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4" />
-</div>
-
 ## 📈 Activity Graph
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mrapiudin&theme=tokyo-night&bg_color=0D1117&color=7c3aed&line=00d4aa&point=7c3aed&area=true&hide_border=true" />
-</div>
-
-## 🔥 Popular Repositories
-
-<div align="center">
-  <a href="https://github.com/mrapiudin/mrapiudin.github.io">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mrapiudin&repo=mrapiudin.github.io&theme=tokyonight" />
-  </a>
-  <a href="https://github.com/mrapiudin/algoritma.github.io">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mrapiudin&repo=algoritma.github.io&theme=tokyonight" />
-  </a>
 </div>
 
 ## 🌐 Connect with me:
